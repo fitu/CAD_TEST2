@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "source_file": "source/v2_lock.stl",
+  "reference": "Height increases downward from the original base underside at source Z=17.5 mm.",
+  "removed_holder_y_limits_mm": [
+    -6.0,
+    3.5
+  ],
+  "removed_holder_volume_mm3": 155.326,
+  "leaf": {
+    "active_length_mm": 26.0,
+    "width_mm": 5.0,
+    "root_thickness_mm": 1.941,
+    "tip_thickness_mm": 0.971,
+    "contact_radius_mm": 1.15,
+    "free_contact_height_mm": 15.264,
+    "assumed_PETG_modulus_mpa": 1600.0
+  },
+  "predicted_contact_states": [
+    {
+      "load_n": 0.5,
+      "contact_height_mm": 14.5,
+      "tip_center_source_y_mm": -2.772,
+      "peak_modeled_bending_strain_percent": 0.228
+    },
+    {
+      "load_n": 3.5,
+      "contact_height_mm": 9.0,
+      "tip_center_source_y_mm": -0.894,
+      "peak_modeled_bending_strain_percent": 1.74
+    }
+  ],
+  "clearance_configurations_checked": 8,
+  "retained_rigid_features_depth_below_base_mm": 8.3,
+  "printed_stl_dimensions_mm": [
+    46.264,
+    52.086,
+    5.0
+  ],
+  "limits": [
+    "Nonlinear beam model with a rigid clamp and freely sliding, moment-free contact.",
+    "Effective modulus, creep, fatigue, print error and housing contact need physical validation."
+  ]
+}

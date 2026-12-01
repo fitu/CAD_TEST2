@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "material": "PLA",
+  "assumed_effective_modulus_gpa": 2.4,
+  "source_lock": "../source/v2_lock.stl",
+  "reference": "Distance below the original bridge underside at source Z=17.5 mm.",
+  "leaf": {
+    "zigzag_waves": 2,
+    "active_length_mm": 28.559,
+    "width_mm": 5.0,
+    "minimum_active_thickness_mm": 1.35,
+    "maximum_active_thickness_mm": 1.667,
+    "free_contact_height_mm": 15.292,
+    "contact_pad_radius_mm": 1.8
+  },
+  "heel": {
+    "footprint_y_by_x_mm": [
+      6.82,
+      5.0
+    ],
+    "outer_fillet_r_mm": 3.313,
+    "inner_fillet_r_mm": 1.386
+  },
+  "modeled_contact_states": [
+    {
+      "modeled_force_n": 0.5,
+      "height_mm": 14.5,
+      "tip_y_mm": -1.122,
+      "peak_modeled_bending_strain_percent": 0.212
+    },
+    {
+      "modeled_force_n": 3.5,
+      "height_mm": 9.0,
+      "tip_y_mm": 0.391,
+      "peak_modeled_bending_strain_percent": 1.577
+    }
+  ],
+  "load_configurations_checked": 15,
+  "minimum_modeled_pad_to_blade_contact_plane_margin_mm": 0.314,
+  "stl_dimensions_mm": [
+    46.292,
+    52.086,
+    5.0
+  ],
+  "limitations": [
+    "Curved beam model with a rigid heel and moment-free, frictionless contact.",
+    "Loads, creep and fatigue of printed PLA require physical measurement."
+  ]
+}

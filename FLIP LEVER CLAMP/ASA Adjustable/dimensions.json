@@ -1,0 +1,22 @@
+{
+  "open_gap_mm": 60.3,
+  "adjustable_stroke_mm": [
+    0,
+    3.0
+  ],
+  "throat_mm": 13.0,
+  "rail_vertical_clearance_mm": 0.45,
+  "guide_clearance_per_side_mm": 0.3,
+  "shrink_assumption": {
+    "x": 0.006,
+    "y": 0.006,
+    "z": 0.002
+  },
+  "pre_scale_print_axes": {
+    "x": 1.0060362173038229,
+    "y": 1.0060362173038229,
+    "z": 1.002004008016032
+  },
+  "coupon_scaled": false,
+  "step_files_scaled": false
+}

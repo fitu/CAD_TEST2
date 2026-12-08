@@ -1,0 +1,150 @@
+{
+  "assemblies": {
+    "assembly_open_3mm.step": {
+      "solids": 28,
+      "size_mm": [
+        49.25,
+        105.15,
+        35.0
+      ]
+    },
+    "assembly_clamped_3mm.step": {
+      "solids": 28,
+      "size_mm": [
+        49.25,
+        105.15,
+        35.0
+      ]
+    }
+  },
+  "meshes_watertight_bed_aligned": {
+    "01_frame_countersunk.stl": {
+      "triangles": 6010,
+      "size_mm": [
+        49.547,
+        104.678,
+        6.012
+      ],
+      "steep_downward_area_above_bed_mm2": 0.0
+    },
+    "02_frame_detent.stl": {
+      "triangles": 5774,
+      "size_mm": [
+        49.547,
+        104.678,
+        6.012
+      ],
+      "steep_downward_area_above_bed_mm2": 0.0
+    },
+    "03_fixed_pad.stl": {
+      "triangles": 2568,
+      "size_mm": [
+        31.992,
+        12.072,
+        16.533
+      ],
+      "steep_downward_area_above_bed_mm2": 0.0
+    },
+    "04_jaw_guide.stl": {
+      "triangles": 2440,
+      "size_mm": [
+        35.714,
+        16.6,
+        9.569
+      ],
+      "steep_downward_area_above_bed_mm2": 0.0
+    },
+    "05_spine_spacer.stl": {
+      "triangles": 1008,
+      "size_mm": [
+        10.06,
+        10.059,
+        16.533
+      ],
+      "steep_downward_area_above_bed_mm2": 0.0
+    },
+    "06_moving_jaw.stl": {
+      "triangles": 1060,
+      "size_mm": [
+        15.091,
+        15.091,
+        11.543
+      ],
+      "steep_downward_area_above_bed_mm2": 49.46
+    },
+    "07_thumb_slide.stl": {
+      "triangles": 2310,
+      "size_mm": [
+        20.02,
+        12.827,
+        23.898
+      ],
+      "steep_downward_area_above_bed_mm2": 0.0
+    },
+    "ASA_fit_coupon_unscaled.stl": {
+      "triangles": 2626,
+      "size_mm": [
+        40.0,
+        18.0,
+        12.0
+      ],
+      "steep_downward_area_above_bed_mm2": 0.0
+    }
+  },
+  "nominal_stroke_sweep": [
+    {
+      "configured_mm": 0.0,
+      "open_gap_mm": 60.3,
+      "closed_gap_mm": 60.3,
+      "positions": 13
+    },
+    {
+      "configured_mm": 0.5,
+      "open_gap_mm": 60.3,
+      "closed_gap_mm": 59.8,
+      "positions": 13
+    },
+    {
+      "configured_mm": 1.0,
+      "open_gap_mm": 60.3,
+      "closed_gap_mm": 59.3,
+      "positions": 13
+    },
+    {
+      "configured_mm": 1.5,
+      "open_gap_mm": 60.3,
+      "closed_gap_mm": 58.8,
+      "positions": 13
+    },
+    {
+      "configured_mm": 2.0,
+      "open_gap_mm": 60.3,
+      "closed_gap_mm": 58.3,
+      "positions": 13
+    },
+    {
+      "configured_mm": 2.5,
+      "open_gap_mm": 60.3,
+      "closed_gap_mm": 57.8,
+      "positions": 13
+    },
+    {
+      "configured_mm": 3.0,
+      "open_gap_mm": 60.3,
+      "closed_gap_mm": 57.3,
+      "positions": 13
+    }
+  ],
+  "minimum_adjuster_protrusion_past_locknut_mm": 0.9,
+  "strength_screen": {
+    "centered_short_duration_screen_N": 100.0,
+    "load_on_more_loaded_side_N": 60.0,
+    "spine_bending_with_1p5_multiplier_MPa": 9.18,
+    "rail_bending_with_1p5_multiplier_MPa": 8.15,
+    "rail_average_bearing_MPa": 5.43,
+    "closed_follower_flat_mean_pressure_MPa": 3.69,
+    "spine_only_opening_at_E1500_MPa_mm": 0.66,
+    "assumed_printed_ASA_screening_allowable_MPa": 12.0,
+    "scope": "Elastic section estimates with solid fills, centered pads, and short-duration load. The frame opening estimate excludes head, screw, rail, jaw and fixture compliance. Material strength, ramps, layer adhesion, cyclic life and creep require a physical test."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "open_gap_mm": 60.3,
+  "stroke_mm": [
+    0,
+    3.0
+  ],
+  "throat_to_pad_center_mm": 13.0,
+  "rocker_angle_deg": 97.0,
+  "maximum_overcenter_extra_travel_mm": 0.0225,
+  "shrink_fractions": {
+    "x": 0.006,
+    "y": 0.006,
+    "z": 0.002
+  },
+  "print_scale_factors": {
+    "x": 1.0060362173038229,
+    "y": 1.0060362173038229,
+    "z": 1.002004008016032
+  }
+}

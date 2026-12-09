@@ -1,0 +1,155 @@
+{
+  "step_assemblies": {
+    "assembly_closed_3mm.step": {
+      "solids": 27,
+      "extent_mm": [
+        54.0,
+        107.238,
+        42.95
+      ]
+    },
+    "assembly_open_3mm.step": {
+      "solids": 27,
+      "extent_mm": [
+        54.0,
+        107.539,
+        42.95
+      ]
+    }
+  },
+  "print_meshes": {
+    "01_drive_plate.stl": {
+      "triangles": 8142,
+      "extent_mm": [
+        54.326,
+        104.628,
+        12.134
+      ],
+      "steep_downward_area_above_bed_mm2": 0.0
+    },
+    "02_cover_plate.stl": {
+      "triangles": 3352,
+      "extent_mm": [
+        54.326,
+        104.628,
+        6.012
+      ],
+      "steep_downward_area_above_bed_mm2": 0.0
+    },
+    "03_fixed_pad.stl": {
+      "triangles": 2568,
+      "extent_mm": [
+        31.992,
+        12.072,
+        16.533
+      ],
+      "steep_downward_area_above_bed_mm2": 0.0
+    },
+    "04_jaw_guide.stl": {
+      "triangles": 2376,
+      "extent_mm": [
+        45.07,
+        16.6,
+        8.617
+      ],
+      "steep_downward_area_above_bed_mm2": 0.0
+    },
+    "05_spine_spacer.stl": {
+      "triangles": 1008,
+      "extent_mm": [
+        10.06,
+        10.057,
+        16.533
+      ],
+      "steep_downward_area_above_bed_mm2": 0.0
+    },
+    "06_captured_jaw.stl": {
+      "triangles": 560,
+      "extent_mm": [
+        16.097,
+        15.091,
+        21.483
+      ],
+      "steep_downward_area_above_bed_mm2": 57.51
+    },
+    "07_eccentric_rotor.stl": {
+      "triangles": 3290,
+      "extent_mm": [
+        23.541,
+        23.534,
+        9.088
+      ],
+      "steep_downward_area_above_bed_mm2": 0.0
+    },
+    "08_thumb_rocker.stl": {
+      "triangles": 4560,
+      "extent_mm": [
+        35.074,
+        31.277,
+        7.595
+      ],
+      "steep_downward_area_above_bed_mm2": 0.0
+    },
+    "ASA_fit_coupon_unscaled.stl": {
+      "triangles": 2626,
+      "extent_mm": [
+        44.0,
+        26.0,
+        12.0
+      ],
+      "steep_downward_area_above_bed_mm2": 0.0
+    }
+  },
+  "motion": [
+    {
+      "configured_mm": 0.0,
+      "open_gap_mm": 60.3,
+      "clamped_gap_mm": 60.3,
+      "positions": 25
+    },
+    {
+      "configured_mm": 0.5,
+      "open_gap_mm": 60.3,
+      "clamped_gap_mm": 59.8,
+      "positions": 25
+    },
+    {
+      "configured_mm": 1.0,
+      "open_gap_mm": 60.3,
+      "clamped_gap_mm": 59.3,
+      "positions": 25
+    },
+    {
+      "configured_mm": 1.5,
+      "open_gap_mm": 60.3,
+      "clamped_gap_mm": 58.8,
+      "positions": 25
+    },
+    {
+      "configured_mm": 2.0,
+      "open_gap_mm": 60.3,
+      "clamped_gap_mm": 58.3,
+      "positions": 25
+    },
+    {
+      "configured_mm": 2.5,
+      "open_gap_mm": 60.3,
+      "clamped_gap_mm": 57.8,
+      "positions": 25
+    },
+    {
+      "configured_mm": 3.0,
+      "open_gap_mm": 60.3,
+      "clamped_gap_mm": 57.3,
+      "positions": 25
+    }
+  ],
+  "load_screen": {
+    "centered_short_duration_design_force_N": 100.0,
+    "one_plate_bending_with_1p5_multiplier_MPa": 8.62,
+    "journal_mean_projected_pressure_MPa": 0.83,
+    "shoulder_pin_cantilever_with_1p5_multiplier_MPa": 35.37,
+    "preliminary_ASA_allowable_MPa": 12.0,
+    "scope": "Elastic section estimates with solid infill and centered pad loading. Journal contact, print quality, friction, strength and wear have not been physically tested."
+  }
+}

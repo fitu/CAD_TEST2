@@ -5,12 +5,14 @@ L,H,D=165,80,12.5
 a=L/2+.8
 h=H+1.6
 b=3.2
-pitch=140
+pitch=155
 def block(x,y,w,t,z,d,r=0):
     p=cq.Workplane().box(w,t,d,centered=(True,True,False)).translate((x,y,z))
     return p.edges('|Z').fillet(r) if r else p
 # Back, cable eyelets, lightening window
+mount_width=pitch+40
 p=block(0,(h+30)/2,2*a+8,h+30,0,b,4)
+p=p.union(block(0,h+17,mount_width,26,0,b,5))
 p=p.cut(block(0,40,123,54,-1,b+2,11))
 for s in (-1,1):
     for dx in (-10,10):

@@ -1,21 +1,29 @@
-# Rear-seat phone holder • Rev A
+# Rear-seat phone holder • Rev B
 
-![Installation and strap routing around each headrest post](installed.svg)
+![Cord routing and printed locking pin](installed.svg)
 
-![Cradle viewed from the passenger side](holder.svg)
+Print **one [cradle](holder.stl) and one [snap pin](pin.stl)**. Only the two plastic parts touch and retain the phone. Two lengths of ordinary 3–5 mm cord attach the frame to exposed headrest posts.
 
-One printed landscape cradle hangs from two exposed front headrest posts. The flat back rests against the seat. Two lower hooks support the phone and short side walls limit sideways motion. The top stays open for loading.
+## Fit before printing
 
-## Check fit
+Designed around a **167 × 80 × 13 mm** cased phone in landscape orientation. Measure across the camera bump and buttons. The channel is 82 mm high and 14 mm deep. Each rail covers up to 6 mm of the opening. The gap between the lips is 70 mm. Smaller phones may rattle or escape. Check button clearance. Leave enough space on the right to slide the full phone in.
 
-The part measures 178 × 120 × 23 mm. The nominal phone space is 168 × 82 × 14 mm including the case and camera bump. Allow clearance for the rounded corners and printer variation. Start with a cased phone around 166 × 80 × 12 mm. Add soft foam strips to take up play without pressing buttons. The hooks overlap the lower screen edge by 7 mm locally.
+Cord holes have a 7.2 mm round seat and a pointed roof for printing. Each pair is 20 mm apart, centered on posts 140 mm apart. Check that the seat allows the frame to rest against it without interfering with the headrest locks or airbags.
 
-The two pairs of 5 × 21 mm slots are centered 140 mm apart. Measure post spacing and exposed height first. For other sizes edit the dimensions in holder.py and run `python holder.py` with CadQuery 2.7.0. Use holder.step for CAD or holder.stl for slicing in mm.
+Edit L, H, D and pitch in [holder.py](holder.py) for a different fit. Start with measured phone dimensions plus 1, 2 and 1 mm respectively. Run `python holder.py` with CadQuery 2.7. [STEP assembly](holder.step) includes both solids.
 
-## Parked prototype check
+![Assembled CAD](holder.svg)
 
-1. Print flat back down in a heat-resistant material such as ASA. Start with four walls and supports under the two overhanging lips. Remove supports and smooth all contact edges.
-2. Use two 16 mm wide hook-and-loop straps. Pass each from behind through one slot, across the front bridge and back through its partner. Wrap around the corresponding post and secure behind the plate. Keep clear of the headrest locks and seat airbags. Skip installation if the headrest cannot stay locked at the correct height or the plate swings.
-3. Lower a dummy phone behind both lips. Stretch a separate snug elastic loop vertically around the phone and plate near one end to prevent upward escape. Check that it cannot slide off or push controls. Pull in every direction and check for slipping, cracks and strap wear before trying a real device.
+## FDM setup
 
-CAD geometry only. No physical fit, hot-cabin, vibration or crash tests. Keep the prototype out of passenger impact zones and remove before driving.
+- Use the supplied STL orientations. The cradle stands on its closed end, **20 × 118 mm footprint, 185 mm tall**. Use an 8–10 mm brim, low acceleration and good bed adhesion. The rails grow vertically. Preview the two short socket bridges in your slicer. Designed for supports off.
+- Print the pin flat, solid, with the split in the bed plane so the legs flex within layers. Clear any brim from the split. Start with 0.4 mm nozzle, 0.2 mm layers, four walls and 20% infill for the body. Use a tough, heat-resistant filament such as ASA with an appropriate enclosure and ventilation. Avoid PLA in hot cars.
+- Clear bridge sag and smooth cord holes. The 7 × 6 mm pin shaft has 0.4 mm nominal clearance per side. Test empty first. Both tips must spring apart below the lower rail and resist pulling up. Reject loose, cracked or sticking pins.
+
+## Parked installation
+
+1. Pass a cord from the back through one hole, across the front and back through its mate. Wrap around one post and tie the ends securely behind the plate with a knot suited to the cord. Repeat at the second post. Keep loops snug and tails tucked away. Check for slipping and swinging.
+2. Slide a dummy phone in from the right behind both lips. Push the pin down through both rails until the shoulders emerge and spread. Check that the phone cannot shake or lift out. To release, support the phone, squeeze the split tips together, push up and withdraw the pin. Keep the loose pin away from children.
+3. Confirm fit, cord security and latch action before using a real device. Keep clear of passenger impact zones. Remove before driving.
+
+Digital checks cover closed STL volumes, STEP reimport and clearance along the insertion path. Printing, latch fatigue, heat, vibration and crash performance remain untested.

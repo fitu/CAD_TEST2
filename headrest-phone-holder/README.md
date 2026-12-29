@@ -1,5 +1,7 @@
 # Rear-seat phone holder • Rev A
 
+![Installation and strap routing around each headrest post](installed.svg)
+
 ![Cradle viewed from the passenger side](holder.svg)
 
 One printed landscape cradle hangs from two exposed front headrest posts. The flat back rests against the seat. Two lower hooks support the phone and short side walls limit sideways motion. The top stays open for loading.

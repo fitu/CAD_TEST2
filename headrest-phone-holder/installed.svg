@@ -1,0 +1,39 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<defs>
+<linearGradient id="steel"><stop stop-color="#566372"/><stop offset=".38" stop-color="#fff"/><stop offset="1" stop-color="#667787"/></linearGradient>
+<linearGradient id="seat" x2="0" y2="1"><stop stop-color="#647384"/><stop offset="1" stop-color="#243040"/></linearGradient>
+<g id="strap"><rect x="-38" y="212" width="16" height="63" rx="8" fill="#102230"/><rect x="22" y="212" width="16" height="63" rx="8" fill="#102230"/><rect x="-32" y="219" width="64" height="48" rx="5" fill="#ff9f39"/><path d="M-29 225H29M-29 261H29" stroke="#a94d11" stroke-dasharray="4 3"/></g>
+</defs>
+<rect width="1100" height="620" fill="#eff4f6"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#142d42">
+<text x="32" y="42" font-size="21" font-weight="bold">Rear passenger view</text>
+<path d="M141 120V340M561 120V340" stroke="none"/>
+<rect x="121" y="120" width="40" height="220" fill="url(#steel)"/><rect x="541" y="120" width="40" height="220" fill="url(#steel)"/>
+<rect x="45" y="62" width="612" height="112" rx="45" fill="url(#seat)"/>
+<path d="M65 130Q70 155 101 155H601Q632 155 637 130" fill="none" stroke="#a4b3bc" stroke-dasharray="6 4"/>
+<path d="M0 620V416Q0 301 152 301H550Q702 301 702 416V620" fill="url(#seat)"/>
+<rect x="84" y="193" width="534" height="360" rx="21" fill="#188d91" stroke="#0b636c" stroke-width="3"/>
+<use xlink:href="#strap" x="141"/><use xlink:href="#strap" x="561"/>
+<rect x="102" y="298" width="498" height="240" rx="34" fill="#101824"/>
+<rect x="112" y="308" width="478" height="220" rx="26" fill="#95d9ed"/>
+<circle cx="427" cy="379" r="40" fill="#ffefbc"/>
+<path d="M112 454L248 358 395 463 506 396 590 453V500H112" fill="#467799"/>
+<path d="M112 479L230 432 382 490 510 448 590 473V503Q590 528 564 528H138Q112 528 112 503" fill="#214360"/>
+<path d="M96 524H203V547H96ZM499 524H606V547H499Z" fill="#09555d"/>
+<g fill="#31b7b6"><rect x="111" y="517" width="108" height="36" rx="6"/><rect x="483" y="517" width="108" height="36" rx="6"/></g>
+<rect x="183" y="191" width="25" height="364" rx="5" fill="#222a35" stroke="#455463"/>
+<text x="351" y="593" text-anchor="middle" fill="white" font-size="17">Black elastic wraps around the phone and plate</text>
+<rect x="720" y="62" width="360" height="535" rx="24" fill="white"/>
+<text x="747" y="103" font-size="21" font-weight="bold">One post from above</text>
+<circle cx="900" cy="204" r="54" fill="url(#steel)" stroke="#556576" stroke-width="3"/>
+<text x="900" y="210" text-anchor="middle" font-size="17">Post</text>
+<path d="M750 291H809M831 291H969M991 291H1050" stroke="#188d91" stroke-width="36"/>
+<path d="M820 311V240Q820 137 900 137T980 240V311Q980 324 967 324H833Q820 324 820 311Z" fill="none" stroke="#f58d24" stroke-width="12"/>
+<text x="900" y="297" text-anchor="middle" fill="white" font-size="16">Plate</text>
+<text x="900" y="358" text-anchor="middle" font-size="15">Phone side</text>
+<path d="M748 384H1050" stroke="#cedde2"/>
+<g font-size="17">
+<text x="747" y="420">Thread a 16 mm strap through</text><text x="747" y="445">both slots. Wrap it around the</text><text x="747" y="470">post and fasten behind the plate.</text>
+<text x="747" y="511">Repeat on the other post.</text>
+<text x="747" y="565" font-weight="bold">Parked fit check only</text></g>
+</g></svg>
